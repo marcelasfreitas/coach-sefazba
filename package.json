@@ -1,0 +1,12 @@
+{
+  "name": "coach-sefaz-api",
+  "version": "1.0.0",
+  "description": "Backend para Coach SEFAZ-BA com OpenAI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "18"
+  }
+}
